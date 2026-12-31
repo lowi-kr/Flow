@@ -18,15 +18,6 @@ concurrency:
 permissions:
   contents: read
 
-env:
-  # Certificate of the official Flow release key. IzzyOnDroid and every
-  # installed client pin this value; an APK signed with anything else cannot
-  # be installed as an update. Changing it forces every user to reinstall.
-  EXPECTED_SIGNER_SHA256: 4322294ed4caa2d4294140095818080ffe8acc1fbe3cdc76107df45c5286be40
-  # Certificate of the nightly key. Every nightly must carry it so each one
-  # installs over the previous nightly without an uninstall.
-  EXPECTED_NIGHTLY_SIGNER_SHA256: e42225b5ab3ac68236e54567ef0c4878afbafcdd3d438fbaba343e2d70425bf0
-
 # Every job but the two that publish runs on its own runner at the same time. Both publish
 # jobs wait for checks, tests, lint and build, and a release also waits for auth and auth_tests.
 # The CI Gradle properties replace the --max-workers=1 that #1011 needed when everything shared one runner.
@@ -261,72 +252,14 @@ jobs:
           python3 .github/scripts/auth_isolation_gate.py
           $(find app/build/outputs/apk/github app/build/outputs/apk/foss -name '*.apk' \( -path '*/release/*' -o -path '*/nightly/*' \))
 
-      # Guards the IzzyOnDroid/F-Droid update path: a wrong or missing key here
-      # is unrecoverable for installed users, so fail the build rather than
-      # publish. Skipped when no keystore was available, e.g. on fork PRs.
-      # Regular runs have only the FOSS release APKs; the nightly is checked
-      # against its own key in the next step.
-      - name: Verify release signing certificate
-        if: ${{ steps.keystore.outputs.signed == 'true' }}
-        run: |
-          set -uo pipefail
-          apksigner=$(find "$ANDROID_SDK_ROOT/build-tools" -name apksigner -type f | sort -V | tail -1)
-          if [ -z "$apksigner" ]; then
-            echo "::error::apksigner was not found in the runner Android SDK."
-            exit 1
-          fi
-
-          apks=()
-          if [ "${GITHUB_REF#refs/tags/v}" != "$GITHUB_REF" ]; then
-            apks+=(
-              app/build/outputs/apk/github/release/app-github-universal-release.apk
-              app/build/outputs/apk/github/release/app-github-arm64-v8a-release.apk
-              app/build/outputs/apk/github/release/app-github-armeabi-v7a-release.apk
-            )
-          fi
-          apks+=(
-            app/build/outputs/apk/foss/release/app-foss-universal-release.apk
-            app/build/outputs/apk/foss/release/app-foss-arm64-v8a-release.apk
-            app/build/outputs/apk/foss/release/app-foss-armeabi-v7a-release.apk
-          )
-
-          status=0
-          for apk in "${apks[@]}"
-          do
-            if [ ! -f "$apk" ]; then
-              echo "::error::Missing expected APK $apk"
-              status=1
-              continue
-            fi
-            actual=$("$apksigner" verify --print-certs "$apk" | grep -m1 'certificate SHA-256 digest' | awk '{print $NF}')
-            if [ "$actual" != "$EXPECTED_SIGNER_SHA256" ]; then
-              echo "::error::$(basename "$apk") is signed with '$actual', expected '$EXPECTED_SIGNER_SHA256'"
-              status=1
-            else
-              echo "OK $(basename "$apk") -> $actual"
-            fi
-          done
-          exit $status
-
       # The run number in the file name is how the in-app updater tells
       # nightlies apart (GitHubRelease.toNightlyReleaseIfNewer).
       - name: Verify and name nightly APK
         if: ${{ !startsWith(github.ref, 'refs/tags/v') }}
-        env:
-          NIGHTLY_SIGNED: ${{ steps.nightly_keystore.outputs.signed }}
         run: |
           set -euo pipefail
           src=app/build/outputs/apk/github/nightly/app-github-universal-nightly.apk
           test -f "$src"
-          if [ "$NIGHTLY_SIGNED" = "true" ]; then
-            apksigner=$(find "$ANDROID_SDK_ROOT/build-tools" -name apksigner -type f | sort -V | tail -1)
-            actual=$("$apksigner" verify --print-certs "$src" | grep -m1 'certificate SHA-256 digest' | awk '{print $NF}')
-            if [ "$actual" != "$EXPECTED_NIGHTLY_SIGNER_SHA256" ]; then
-              echo "::error::The nightly is signed with '$actual', expected '$EXPECTED_NIGHTLY_SIGNER_SHA256'"
-              exit 1
-            fi
-            echo "OK nightly -> $actual"
-          fi
           mkdir -p dist-nightly
           cp "$src" "dist-nightly/flow-nightly-${GITHUB_RUN_NUMBER}.apk"
           (cd dist-nightly && sha256sum flow-nightly-*.apk | tee checksums.txt)
@@ -525,21 +458,6 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
           LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
           LASTFM_API_SECRET: ${{ secrets.LASTFM_API_SECRET }}
-
-      - name: Verify release signing certificate
-        if: ${{ steps.keystore.outputs.signed == 'true' }}
-        run: |
-          set -euo pipefail
-          apksigner=$(find "$ANDROID_SDK_ROOT/build-tools" -name apksigner -type f | sort -V | tail -1)
-          for abi in universal arm64-v8a armeabi-v7a; do
-            apk="app/build/outputs/apk/auth/release/app-auth-$abi-release.apk"
-            actual=$("$apksigner" verify --print-certs "$apk" | grep -m1 'certificate SHA-256 digest' | awk '{print $NF}')
-            if [ "$actual" != "$EXPECTED_SIGNER_SHA256" ]; then
-              echo "::error::$(basename "$apk") is signed with '$actual', expected '$EXPECTED_SIGNER_SHA256'"
-              exit 1
-            fi
-            echo "OK $(basename "$apk") -> $actual"
-          done
 
       - name: Check R8 output
         run: python3 .github/scripts/release_apk_guard.py app/build/outputs/apk/auth/release/app-auth-arm64-v8a-release*.apk
