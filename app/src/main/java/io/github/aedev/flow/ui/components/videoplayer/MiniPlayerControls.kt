@@ -1,9 +1,13 @@
 package io.github.aedev.flow.ui.components.videoplayer
 
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -13,6 +17,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.QueueMusic
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.Forward10
 import androidx.compose.material.icons.rounded.Pause
@@ -47,6 +52,7 @@ import io.github.aedev.flow.player.GlobalPlayerState
 import io.github.aedev.flow.player.state.EnhancedPlayerState
 import io.github.aedev.flow.ui.components.videoplayer.motion.lerpClamped
 import io.github.aedev.flow.ui.theme.PlayerScrimContent
+import io.github.aedev.flow.ui.theme.PlayerScrimGestureHud
 import io.github.aedev.flow.ui.theme.PlayerScrimMiniButton
 import io.github.aedev.flow.ui.theme.PlayerScrimMiniTopButton
 import io.github.aedev.flow.ui.utils.LocalWindowSizeClass
@@ -106,6 +112,24 @@ internal fun BoxScope.MiniPlayerControlsLayer(
             color = MaterialTheme.colorScheme.primary,
             trackColor = Color.Transparent,
         )
+
+        AnimatedVisibility(
+            visible = state.isCloseArmed,
+            enter = fadeIn(MaterialTheme.motionScheme.fastEffectsSpec()),
+            exit = fadeOut(MaterialTheme.motionScheme.fastEffectsSpec()),
+        ) {
+            Box(
+                modifier = Modifier.fillMaxSize().background(PlayerScrimGestureHud),
+                contentAlignment = Alignment.Center,
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Close,
+                    contentDescription = null,
+                    tint = PlayerScrimContent,
+                    modifier = Modifier.size(32.dp),
+                )
+            }
+        }
     }
 }
 
@@ -124,6 +148,7 @@ internal fun MiniPlayerControls(
     onNext: () -> Unit,
     onPrevious: () -> Unit,
     onClose: () -> Unit,
+    onOpenQueue: (() -> Unit)? = null,
 ) {
     val isWideWindow = LocalWindowSizeClass.current.isMediumWidth
 
@@ -138,9 +163,23 @@ internal fun MiniPlayerControls(
     val topTouchSize = if (isWideWindow) 50.dp else 42.dp
     val topBgSize = if (isWideWindow) 42.dp else 34.dp
 
-    Box(
+    BoxWithConstraints(
         modifier = Modifier.fillMaxSize(),
     ) {
+        if (onOpenQueue != null) {
+            // A tall video's window is too narrow for a third button in the top row.
+            val fitsTopRow = maxWidth >= topTouchSize * 2 + finalTouchSize
+            Box(modifier = Modifier.align(if (fitsTopRow) Alignment.TopCenter else Alignment.Center).padding(top = 4.dp)) {
+                MiniPlayerIconButton(
+                    imageVector = Icons.AutoMirrored.Rounded.QueueMusic,
+                    contentDescription = stringResource(R.string.mini_button_queue),
+                    touchSize = finalTouchSize,
+                    backgroundSize = topBgSize,
+                    iconSize = finalIconSize,
+                    onClick = onOpenQueue,
+                )
+            }
+        }
         IconButton(
             onClick = onPlayPause,
             modifier =
