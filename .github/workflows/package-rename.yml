@@ -1,3 +1,4 @@
+# Reverses the earlier rename so this branch matches main.
 name: Restore package name
 on:
   workflow_dispatch:
