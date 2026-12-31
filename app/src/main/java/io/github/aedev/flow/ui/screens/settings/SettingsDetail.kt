@@ -18,6 +18,8 @@ import io.github.aedev.flow.ui.screens.settings.content.ContentSettingsScreen
 import io.github.aedev.flow.ui.screens.settings.content.LibrarySettingsScreen
 import io.github.aedev.flow.ui.screens.settings.content.MusicHomeSettingsScreen
 import io.github.aedev.flow.ui.screens.settings.diagnostics.DiagnosticsScreen
+import io.github.aedev.flow.ui.screens.settings.discord.DiscordCustomizeScreen
+import io.github.aedev.flow.ui.screens.settings.downloads.ChannelAutoDownloadScreen
 import io.github.aedev.flow.ui.screens.settings.downloads.DownloadSettingsScreen
 import io.github.aedev.flow.ui.screens.settings.history.HistorySettingsScreen
 import io.github.aedev.flow.ui.screens.settings.integrations.IntegrationsScreen
@@ -35,6 +37,7 @@ import io.github.aedev.flow.ui.screens.settings.security.SecurityScreen
 import io.github.aedev.flow.ui.screens.settings.taste.DiscoverChannelsScreen
 import io.github.aedev.flow.ui.screens.settings.taste.FavouriteArtistsScreen
 import io.github.aedev.flow.ui.screens.settings.taste.HiddenContentScreen
+import io.github.aedev.flow.ui.screens.settings.taste.InterestsScreen
 import io.github.aedev.flow.ui.screens.settings.taste.TasteScreen
 import io.github.aedev.flow.ui.screens.settings.topics.TopicPreferencesScreen
 import io.github.aedev.flow.ui.screens.settings.wellbeing.WellbeingScreen
@@ -66,6 +69,10 @@ internal fun SettingsDetail(
 
         SettingsDestination.TASTE -> {
             TasteScreen(onBack = onBack, highlight = target.highlight, onNavigate = onNavigate, onOpenRecap = onOpenRecap)
+        }
+
+        SettingsDestination.INTERESTS -> {
+            InterestsScreen(onBack = onBack, highlight = target.highlight, groupRef = target.tab, onNavigate = onNavigate)
         }
 
         SettingsDestination.HIDDEN_CONTENT -> {
@@ -156,6 +163,10 @@ internal fun SettingsDetail(
             ScrobblingScreen(onBack = onBack, highlight = target.highlight)
         }
 
+        SettingsDestination.DISCORD_PRESENCE -> {
+            DiscordCustomizeScreen(onBack = onBack, highlight = target.highlight)
+        }
+
         SettingsDestination.BACKUP -> {
             BackupScreen(onBack = onBack, highlight = target.highlight, tab = target.tab)
         }
@@ -182,6 +193,10 @@ internal fun SettingsDetail(
 
         SettingsDestination.LOCAL_MEDIA -> {
             LocalMediaSettingsScreen(onBack = onBack, highlight = target.highlight)
+        }
+
+        SettingsDestination.CHANNEL_AUTO_DOWNLOAD -> {
+            ChannelAutoDownloadScreen(onBack = onBack, highlight = target.highlight)
         }
 
         SettingsDestination.NOTIFICATIONS -> {
