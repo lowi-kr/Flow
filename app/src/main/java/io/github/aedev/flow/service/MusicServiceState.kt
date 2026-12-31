@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.service
+package io.github.aedev.flow.service
 
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

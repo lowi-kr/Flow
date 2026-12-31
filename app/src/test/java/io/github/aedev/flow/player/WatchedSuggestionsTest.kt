@@ -1,11 +1,11 @@
-package com.arubr.smsvcodes.player
+package io.github.aedev.flow.player
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.data.local.PlayerPreferences
-import com.arubr.smsvcodes.data.local.WatchedThreshold
-import com.arubr.smsvcodes.data.local.dao.WatchHistoryDao
-import com.arubr.smsvcodes.data.local.dao.WatchProgress
-import com.arubr.smsvcodes.data.model.Video
+import io.github.aedev.flow.data.local.PlayerPreferences
+import io.github.aedev.flow.data.local.WatchedThreshold
+import io.github.aedev.flow.data.local.dao.WatchHistoryDao
+import io.github.aedev.flow.data.local.dao.WatchProgress
+import io.github.aedev.flow.data.model.Video
 import io.mockk.coEvery
 import io.mockk.coVerify
 import io.mockk.every

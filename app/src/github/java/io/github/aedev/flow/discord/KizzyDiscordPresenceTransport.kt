@@ -1,10 +1,10 @@
-package com.arubr.smsvcodes.discord
+package io.github.aedev.flow.discord
 
 import android.app.Activity
 import android.content.Context
 import android.content.Intent
 import androidx.annotation.StringRes
-import com.arubr.smsvcodes.R
+import io.github.aedev.flow.R
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope

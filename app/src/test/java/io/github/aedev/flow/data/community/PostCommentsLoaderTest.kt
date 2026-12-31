@@ -1,9 +1,9 @@
-package com.arubr.smsvcodes.data.community
+package io.github.aedev.flow.data.community
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.data.model.Comment
-import com.arubr.smsvcodes.innertube.pages.renderer.CommunityCommentsPage
-import com.arubr.smsvcodes.innertube.pages.renderer.CommunityPost
+import io.github.aedev.flow.data.model.Comment
+import io.github.aedev.flow.innertube.pages.renderer.CommunityCommentsPage
+import io.github.aedev.flow.innertube.pages.renderer.CommunityPost
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.StandardTestDispatcher

@@ -1,6 +1,6 @@
-package com.arubr.smsvcodes.data.newmusic
+package io.github.aedev.flow.data.newmusic
 
-import com.arubr.smsvcodes.data.music.model.MusicArtist
+import io.github.aedev.flow.data.music.model.MusicArtist
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withTimeoutOrNull

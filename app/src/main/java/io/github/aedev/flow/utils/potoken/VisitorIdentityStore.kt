@@ -1,10 +1,10 @@
-package com.arubr.smsvcodes.utils.potoken
+package io.github.aedev.flow.utils.potoken
 
 import android.content.Context
 import android.content.SharedPreferences
 import android.net.ConnectivityManager
 import dagger.hilt.android.qualifiers.ApplicationContext
-import com.arubr.smsvcodes.data.profile.ProfileFiles
+import io.github.aedev.flow.data.profile.ProfileFiles
 import javax.inject.Inject
 import javax.inject.Singleton
 

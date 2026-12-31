@@ -1,6 +1,6 @@
-package com.arubr.smsvcodes.data.contentfilter.aislist
+package io.github.aedev.flow.data.contentfilter.aislist
 
-import com.arubr.smsvcodes.BuildConfig
+import io.github.aedev.flow.BuildConfig
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import okhttp3.CacheControl

@@ -1,8 +1,8 @@
-package com.arubr.smsvcodes.ui.screens.playon
+package io.github.aedev.flow.ui.screens.playon
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.sync2.live.LiveMessage
-import com.arubr.smsvcodes.sync2.live.LivePeer
+import io.github.aedev.flow.sync2.live.LiveMessage
+import io.github.aedev.flow.sync2.live.LivePeer
 import org.junit.Test
 
 class PlayingElsewhereTest {

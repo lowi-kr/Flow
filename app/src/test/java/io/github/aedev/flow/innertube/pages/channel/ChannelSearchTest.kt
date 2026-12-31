@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.innertube.pages.channel
+package io.github.aedev.flow.innertube.pages.channel
 
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test

@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.sync.transport
+package io.github.aedev.flow.sync.transport
 
 /**
  * Orders stop requests against the service's own start. Android kills the app when a service started

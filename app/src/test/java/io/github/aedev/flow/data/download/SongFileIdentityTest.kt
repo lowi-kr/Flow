@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.data.download
+package io.github.aedev.flow.data.download
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.innertube.models.response.PlayerResponse.StreamingData.Format
+import io.github.aedev.flow.innertube.models.response.PlayerResponse.StreamingData.Format
 import org.junit.Test
 
 class SongFileIdentityTest {

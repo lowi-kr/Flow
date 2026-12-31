@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.data.profile
+package io.github.aedev.flow.data.profile
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.notification.UpcomingReminder
+import io.github.aedev.flow.notification.UpcomingReminder
 import org.junit.Test
 
 class ProfileWorkTest {

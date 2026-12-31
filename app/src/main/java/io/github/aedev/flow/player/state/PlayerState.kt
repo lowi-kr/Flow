@@ -1,6 +1,6 @@
-package com.arubr.smsvcodes.player.state
+package io.github.aedev.flow.player.state
 
-import com.arubr.smsvcodes.data.local.DEFAULT_VIDEO_VOLUME_NORMALIZATION
+import io.github.aedev.flow.data.local.DEFAULT_VIDEO_VOLUME_NORMALIZATION
 
 data class EnhancedPlayerState(
     val currentVideoId: String? = null,

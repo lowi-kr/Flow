@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.data.local
+package io.github.aedev.flow.data.local
 
 import com.google.gson.Gson
 import com.google.gson.Strictness

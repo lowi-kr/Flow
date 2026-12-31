@@ -1,6 +1,6 @@
-package com.arubr.smsvcodes.data.subscriptions
+package io.github.aedev.flow.data.subscriptions
 
-import com.arubr.smsvcodes.data.model.SubscriptionGroup
+import io.github.aedev.flow.data.model.SubscriptionGroup
 
 /**
  * The channels the All chip shows, or null for every subscription (#1387).

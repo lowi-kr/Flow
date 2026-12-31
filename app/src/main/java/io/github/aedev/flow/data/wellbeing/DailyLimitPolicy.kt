@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.data.wellbeing
+package io.github.aedev.flow.data.wellbeing
 
 import androidx.compose.runtime.Immutable
 

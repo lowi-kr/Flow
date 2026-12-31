@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.ui
+package io.github.aedev.flow.ui
 
 /**
  * The restored mini player setting is about a session brought back from last time. A song already

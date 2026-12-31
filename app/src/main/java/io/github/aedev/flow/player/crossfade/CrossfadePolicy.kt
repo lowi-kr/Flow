@@ -1,6 +1,6 @@
-package com.arubr.smsvcodes.player.crossfade
+package io.github.aedev.flow.player.crossfade
 
-import com.arubr.smsvcodes.data.local.CrossfadeCurve
+import io.github.aedev.flow.data.local.CrossfadeCurve
 import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.cos

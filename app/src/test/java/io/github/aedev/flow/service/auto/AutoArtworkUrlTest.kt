@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.service.auto
+package io.github.aedev.flow.service.auto
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.BuildConfig
+import io.github.aedev.flow.BuildConfig
 import org.junit.Test
 
 class AutoArtworkUrlTest {

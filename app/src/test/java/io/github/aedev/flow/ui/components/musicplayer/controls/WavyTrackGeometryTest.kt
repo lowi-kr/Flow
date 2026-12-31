@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.ui.components.musicplayer.controls
+package io.github.aedev.flow.ui.components.musicplayer.controls
 
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test

@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.ui.tv.screens
+package io.github.aedev.flow.ui.tv.screens
 
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test

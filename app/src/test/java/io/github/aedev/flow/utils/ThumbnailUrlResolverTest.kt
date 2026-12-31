@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.utils
+package io.github.aedev.flow.utils
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.data.local.ThumbnailQuality
+import io.github.aedev.flow.data.local.ThumbnailQuality
 import org.junit.Test
 
 class ThumbnailUrlResolverTest {

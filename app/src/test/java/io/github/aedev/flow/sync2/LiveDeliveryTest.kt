@@ -1,8 +1,8 @@
-package com.arubr.smsvcodes.sync2
+package io.github.aedev.flow.sync2
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.sync2.live.LiveTransport
-import com.arubr.smsvcodes.sync2.live.deliverLive
+import io.github.aedev.flow.sync2.live.LiveTransport
+import io.github.aedev.flow.sync2.live.deliverLive
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertThrows

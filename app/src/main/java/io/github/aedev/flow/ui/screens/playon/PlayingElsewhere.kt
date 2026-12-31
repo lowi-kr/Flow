@@ -1,6 +1,6 @@
-package com.arubr.smsvcodes.ui.screens.playon
+package io.github.aedev.flow.ui.screens.playon
 
-import com.arubr.smsvcodes.sync2.live.LivePeer
+import io.github.aedev.flow.sync2.live.LivePeer
 
 /**
  * A device's `now` counts as current this long after it arrived. A playing device repeats it every

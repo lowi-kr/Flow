@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.data.translation
+package io.github.aedev.flow.data.translation
 
 import com.google.common.truth.Truth.assertThat
 import okio.Buffer

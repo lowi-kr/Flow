@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.ui.utils
+package io.github.aedev.flow.ui.utils
 
 import android.content.BroadcastReceiver
 import android.content.Context

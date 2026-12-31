@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.utils
+package io.github.aedev.flow.utils
 
 /** The list with the item keyed [fromKey] moved to where [toKey] is, or null when either key is missing. */
 fun <T> List<T>.movedByKey(

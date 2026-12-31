@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.data.local
+package io.github.aedev.flow.data.local
 
 import com.google.gson.GsonBuilder
 import org.junit.Assert.assertArrayEquals

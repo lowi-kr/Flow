@@ -1,6 +1,6 @@
-package com.arubr.smsvcodes.player.dlna
+package io.github.aedev.flow.player.dlna
 
-import com.arubr.smsvcodes.utils.LanAddress
+import io.github.aedev.flow.utils.LanAddress
 import java.net.Inet4Address
 import java.net.NetworkInterface
 

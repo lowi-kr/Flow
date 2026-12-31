@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.player
+package io.github.aedev.flow.player
 
 object PlayerChannelMetadataPolicy {
     private const val CHANNEL_ID_PREFIX = "UC"

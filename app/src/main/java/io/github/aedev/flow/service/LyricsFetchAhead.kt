@@ -1,6 +1,6 @@
-package com.arubr.smsvcodes.service
+package io.github.aedev.flow.service
 
-import com.arubr.smsvcodes.data.localmedia.LocalMediaIds
+import io.github.aedev.flow.data.localmedia.LocalMediaIds
 
 /**
  * Whether the next song's lyrics are worth fetching before it starts. Skipped songs cost one lookup

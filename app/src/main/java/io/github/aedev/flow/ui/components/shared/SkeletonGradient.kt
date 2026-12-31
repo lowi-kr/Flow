@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.ui.components.shared
+package io.github.aedev.flow.ui.components.shared
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.material3.MaterialTheme
@@ -12,9 +12,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.lerp
-import com.arubr.smsvcodes.data.local.ThumbnailQuality
-import com.arubr.smsvcodes.ui.theme.tone
-import com.arubr.smsvcodes.ui.theme.withTone
+import io.github.aedev.flow.data.local.ThumbnailQuality
+import io.github.aedev.flow.ui.theme.tone
+import io.github.aedev.flow.ui.theme.withTone
 
 private const val THEME_TINT = 0.3f
 private const val MID_TONE = 50.0

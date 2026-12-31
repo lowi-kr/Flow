@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.innertube.pages
+package io.github.aedev.flow.innertube.pages
 
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement

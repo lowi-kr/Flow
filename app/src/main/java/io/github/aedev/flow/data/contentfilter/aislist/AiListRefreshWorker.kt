@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.data.contentfilter.aislist
+package io.github.aedev.flow.data.contentfilter.aislist
 
 import android.content.Context
 import androidx.work.BackoffPolicy

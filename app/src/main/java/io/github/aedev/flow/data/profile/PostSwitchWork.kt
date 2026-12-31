@@ -1,9 +1,9 @@
-package com.arubr.smsvcodes.data.profile
+package io.github.aedev.flow.data.profile
 
 import android.content.Context
 import dagger.hilt.android.qualifiers.ApplicationContext
-import com.arubr.smsvcodes.widget.core.FlowWidgets
-import com.arubr.smsvcodes.widget.core.refresh.WidgetContentSync
+import io.github.aedev.flow.widget.core.FlowWidgets
+import io.github.aedev.flow.widget.core.refresh.WidgetContentSync
 import javax.inject.Inject
 import javax.inject.Singleton
 

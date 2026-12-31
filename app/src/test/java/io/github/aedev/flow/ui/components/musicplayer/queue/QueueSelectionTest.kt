@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.ui.components.musicplayer.queue
+package io.github.aedev.flow.ui.components.musicplayer.queue
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.data.music.model.MusicTrack
+import io.github.aedev.flow.data.music.model.MusicTrack
 import io.mockk.every
 import io.mockk.mockk
 import org.junit.Test

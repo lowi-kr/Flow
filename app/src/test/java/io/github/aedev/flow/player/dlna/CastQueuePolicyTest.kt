@@ -1,8 +1,8 @@
-package com.arubr.smsvcodes.player.dlna
+package io.github.aedev.flow.player.dlna
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.innertube.models.response.PlayerResponse
-import com.arubr.smsvcodes.player.RepeatMode
+import io.github.aedev.flow.innertube.models.response.PlayerResponse
+import io.github.aedev.flow.player.RepeatMode
 import org.junit.Test
 
 class CastQueuePolicyTest {

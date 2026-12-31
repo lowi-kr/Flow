@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.ui.screens.update
+package io.github.aedev.flow.ui.screens.update
 
 import android.content.Intent
 import com.google.common.truth.Truth.assertThat

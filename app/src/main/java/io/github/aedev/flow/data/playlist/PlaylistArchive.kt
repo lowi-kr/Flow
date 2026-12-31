@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.data.playlist
+package io.github.aedev.flow.data.playlist
 
 import java.io.BufferedInputStream
 import java.io.ByteArrayOutputStream

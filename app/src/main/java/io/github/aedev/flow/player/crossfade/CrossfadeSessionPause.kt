@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.player.crossfade
+package io.github.aedev.flow.player.crossfade
 
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

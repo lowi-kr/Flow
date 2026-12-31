@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.notification
+package io.github.aedev.flow.notification
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.data.local.LocalDataManager.AutoBackupType
+import io.github.aedev.flow.data.local.LocalDataManager.AutoBackupType
 import org.junit.Test
 
 class AutoBackupTypeTest {

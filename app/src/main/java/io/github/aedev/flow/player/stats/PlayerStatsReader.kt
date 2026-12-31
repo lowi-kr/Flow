@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.player.stats
+package io.github.aedev.flow.player.stats
 
 import android.graphics.Rect
 import android.os.Build

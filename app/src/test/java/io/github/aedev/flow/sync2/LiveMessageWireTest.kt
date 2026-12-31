@@ -1,6 +1,6 @@
-package com.arubr.smsvcodes.sync2
+package io.github.aedev.flow.sync2
 
-import com.arubr.smsvcodes.sync2.live.LiveMessage
+import io.github.aedev.flow.sync2.live.LiveMessage
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

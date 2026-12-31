@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.applock
+package io.github.aedev.flow.applock
 
 import android.os.Build
 import java.util.concurrent.TimeUnit

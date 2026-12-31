@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.ui.theme
+package io.github.aedev.flow.ui.theme
 
 import com.google.common.truth.Truth.assertThat
 import com.google.common.truth.Truth.assertWithMessage

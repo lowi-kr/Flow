@@ -1,8 +1,8 @@
-package com.arubr.smsvcodes.player.dlna
+package io.github.aedev.flow.player.dlna
 
-import com.arubr.smsvcodes.innertube.models.response.PlayerResponse
-import com.arubr.smsvcodes.player.RepeatMode
-import com.arubr.smsvcodes.player.stream.preferNonDrc
+import io.github.aedev.flow.innertube.models.response.PlayerResponse
+import io.github.aedev.flow.player.RepeatMode
+import io.github.aedev.flow.player.stream.preferNonDrc
 
 /** What a renderer reported when the phone last asked: its transport state and where it was, in ms. */
 internal data class CastStatus(

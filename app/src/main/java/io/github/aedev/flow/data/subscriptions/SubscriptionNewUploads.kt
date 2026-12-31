@@ -1,6 +1,6 @@
-package com.arubr.smsvcodes.data.subscriptions
+package io.github.aedev.flow.data.subscriptions
 
-import com.arubr.smsvcodes.data.model.Video
+import io.github.aedev.flow.data.model.Video
 
 /** When each subscribed channel's page was last opened, kept in one preference as `id=millis` pairs (#1755). */
 internal fun parseChannelSeenAt(stored: String?): Map<String, Long> =

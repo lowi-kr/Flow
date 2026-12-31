@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.data.contentfilter.aislist
+package io.github.aedev.flow.data.contentfilter.aislist
 
 import com.google.common.truth.Truth.assertThat
 import kotlinx.serialization.json.Json

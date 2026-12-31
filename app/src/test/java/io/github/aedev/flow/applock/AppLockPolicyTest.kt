@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.applock
+package io.github.aedev.flow.applock
 
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test

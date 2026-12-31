@@ -48,27 +48,27 @@
 }
 
 ## Keep data models and serialization structures
--keep class com.arubr.smsvcodes.data.model.** { *; }
--keep class com.arubr.smsvcodes.data.local.** { *; }
--keep class com.arubr.smsvcodes.data.lyrics.** { *; }
--keep class com.arubr.smsvcodes.innertube.models.** { *; }
+-keep class io.github.aedev.flow.data.model.** { *; }
+-keep class io.github.aedev.flow.data.local.** { *; }
+-keep class io.github.aedev.flow.data.lyrics.** { *; }
+-keep class io.github.aedev.flow.innertube.models.** { *; }
 
 ## Gson-persisted models that live OUTSIDE the packages above (issue #996): without an
 ## explicit keep, R8 may strip the generic Signature of MusicTrack.artists, and cached
 ## history/queues then deserialize artist entries as LinkedTreeMaps that crash the music
 ## feed with a ClassCastException on first access. Any new Gson-persisted model must be
 ## added here (or live in a kept package), whatever package it renders from.
--keep class com.arubr.smsvcodes.data.music.model.MusicTrack { *; }
--keep class com.arubr.smsvcodes.data.music.model.MusicArtist { *; }
--keep class com.arubr.smsvcodes.data.music.model.MusicItemType { *; }
--keep class com.arubr.smsvcodes.data.music.Playlist { *; }
--keep class com.arubr.smsvcodes.data.music.DownloadedTrack { *; }
+-keep class io.github.aedev.flow.data.music.model.MusicTrack { *; }
+-keep class io.github.aedev.flow.data.music.model.MusicArtist { *; }
+-keep class io.github.aedev.flow.data.music.model.MusicItemType { *; }
+-keep class io.github.aedev.flow.data.music.Playlist { *; }
+-keep class io.github.aedev.flow.data.music.DownloadedTrack { *; }
 
 ## Shazam recognition models + kotlinx serializers
--keepclasseswithmembers class com.arubr.smsvcodes.data.recognition.shazam.** {
+-keepclasseswithmembers class io.github.aedev.flow.data.recognition.shazam.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
--keepclassmembers class com.arubr.smsvcodes.data.recognition.shazam.** {
+-keepclassmembers class io.github.aedev.flow.data.recognition.shazam.** {
     *** Companion;
 }
 

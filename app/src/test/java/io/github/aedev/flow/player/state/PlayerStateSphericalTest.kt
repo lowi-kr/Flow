@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.player.state
+package io.github.aedev.flow.player.state
 
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test

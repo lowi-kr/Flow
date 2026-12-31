@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.player.datasource
+package io.github.aedev.flow.player.datasource
 
 import android.content.Context
 import android.net.Uri
@@ -8,7 +8,7 @@ import androidx.annotation.RequiresApi
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.DataSource
 import androidx.media3.datasource.HttpEngineDataSource
-import com.arubr.smsvcodes.network.AppProxyManager
+import io.github.aedev.flow.network.AppProxyManager
 import java.util.concurrent.Executors
 
 /**

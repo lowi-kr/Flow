@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.data.subscriptions
+package io.github.aedev.flow.data.subscriptions
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.innertube.pages.renderer.CommunityPost
+import io.github.aedev.flow.innertube.pages.renderer.CommunityPost
 import org.junit.Test
 import java.time.Duration
 

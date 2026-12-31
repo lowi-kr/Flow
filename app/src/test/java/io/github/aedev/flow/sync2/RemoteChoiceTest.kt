@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.sync2
+package io.github.aedev.flow.sync2
 
-import com.arubr.smsvcodes.sync2.live.QUIET_CHECK_MS
-import com.arubr.smsvcodes.sync2.live.RemoteChoice
+import io.github.aedev.flow.sync2.live.QUIET_CHECK_MS
+import io.github.aedev.flow.sync2.live.RemoteChoice
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.launch

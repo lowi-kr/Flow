@@ -1,9 +1,9 @@
-package com.arubr.smsvcodes.player
+package io.github.aedev.flow.player
 
-import com.arubr.smsvcodes.data.local.PlayerPreferences
-import com.arubr.smsvcodes.data.local.dao.WatchHistoryDao
-import com.arubr.smsvcodes.data.model.Video
-import com.arubr.smsvcodes.data.paging.watchedVideoIds
+import io.github.aedev.flow.data.local.PlayerPreferences
+import io.github.aedev.flow.data.local.dao.WatchHistoryDao
+import io.github.aedev.flow.data.model.Video
+import io.github.aedev.flow.data.paging.watchedVideoIds
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.first
 import javax.inject.Inject

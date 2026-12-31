@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.player.sponsorblock
+package io.github.aedev.flow.player.sponsorblock
 
-import com.arubr.smsvcodes.data.local.SponsorBlockAction
-import com.arubr.smsvcodes.data.model.SponsorBlockSegment
+import io.github.aedev.flow.data.local.SponsorBlockAction
+import io.github.aedev.flow.data.model.SponsorBlockSegment
 
 /**
  * What to do at one position. For an automatic skip, [chain] is every auto-skip segment the jump

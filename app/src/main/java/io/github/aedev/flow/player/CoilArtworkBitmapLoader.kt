@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.player
+package io.github.aedev.flow.player
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -16,8 +16,8 @@ import coil3.toBitmap
 import com.google.common.util.concurrent.ListenableFuture
 import com.google.common.util.concurrent.MoreExecutors
 import com.google.common.util.concurrent.SettableFuture
-import com.arubr.smsvcodes.service.auto.AutoArtworkProvider
-import com.arubr.smsvcodes.utils.PerformanceDispatcher
+import io.github.aedev.flow.service.auto.AutoArtworkProvider
+import io.github.aedev.flow.utils.PerformanceDispatcher
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.SupervisorJob

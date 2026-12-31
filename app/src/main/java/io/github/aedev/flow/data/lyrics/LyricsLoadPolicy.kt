@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.data.lyrics
+package io.github.aedev.flow.data.lyrics
 
 /**
  * Which song changes may look up lyrics online. With "load lyrics only when opened" off, every one does, so the

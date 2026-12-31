@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.ui.components.musicplayer.mini
+package io.github.aedev.flow.ui.components.musicplayer.mini
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.data.local.CoverShape
+import io.github.aedev.flow.data.local.CoverShape
 import org.junit.Test
 
 class TrackCoverShapesTest {

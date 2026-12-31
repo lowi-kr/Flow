@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.utils
+package io.github.aedev.flow.utils
 
 import android.content.ActivityNotFoundException
 import android.content.Context
@@ -7,7 +7,7 @@ import android.content.pm.PackageManager
 import android.content.pm.ResolveInfo
 import android.os.Build
 import android.widget.Toast
-import com.arubr.smsvcodes.R
+import io.github.aedev.flow.R
 
 /**
  * Hands text to the translator app the viewer has installed. Android's Translate action comes

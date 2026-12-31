@@ -1,9 +1,9 @@
-package com.arubr.smsvcodes.data.lyrics.kugou
+package io.github.aedev.flow.data.lyrics.kugou
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.data.lyrics.LyricsMatching
-import com.arubr.smsvcodes.data.lyrics.kugou.models.SearchLyricsResponse
-import com.arubr.smsvcodes.data.lyrics.kugou.models.SearchSongResponse
+import io.github.aedev.flow.data.lyrics.LyricsMatching
+import io.github.aedev.flow.data.lyrics.kugou.models.SearchLyricsResponse
+import io.github.aedev.flow.data.lyrics.kugou.models.SearchSongResponse
 import org.junit.Test
 
 class KuGouMatchingTest {

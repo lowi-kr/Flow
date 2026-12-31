@@ -1,6 +1,6 @@
-package com.arubr.smsvcodes.ui.screens.subscriptions
+package io.github.aedev.flow.ui.screens.subscriptions
 
-import com.arubr.smsvcodes.data.model.Channel
+import io.github.aedev.flow.data.model.Channel
 
 /** The pinned channel ids kept in one preference, in pin order (#1776). */
 internal fun parsePinnedChannels(stored: String?): List<String> =

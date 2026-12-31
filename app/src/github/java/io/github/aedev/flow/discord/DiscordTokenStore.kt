@@ -1,11 +1,11 @@
-package com.arubr.smsvcodes.discord
+package io.github.aedev.flow.discord
 
 import android.content.Context
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
 import android.util.AtomicFile
 import android.util.Base64
-import com.arubr.smsvcodes.data.profile.ProfileFiles
+import io.github.aedev.flow.data.profile.ProfileFiles
 import org.json.JSONObject
 import java.io.File
 import java.security.KeyStore

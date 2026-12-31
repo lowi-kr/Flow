@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.player
+package io.github.aedev.flow.player
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.player.MutePausePolicy.Action
+import io.github.aedev.flow.player.MutePausePolicy.Action
 import org.junit.Test
 
 class MutePausePolicyTest {

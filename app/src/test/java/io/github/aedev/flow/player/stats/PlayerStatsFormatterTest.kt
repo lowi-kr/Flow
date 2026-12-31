@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.player.stats
+package io.github.aedev.flow.player.stats
 
 import com.google.common.truth.Truth.assertThat
-import com.arubr.smsvcodes.R
+import io.github.aedev.flow.R
 import org.junit.Test
 
 class PlayerStatsFormatterTest {

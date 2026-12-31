@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.data.translation
+package io.github.aedev.flow.data.translation
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable

@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.player.crossfade
+package io.github.aedev.flow.player.crossfade
 
 import android.os.Handler
 import android.os.Looper

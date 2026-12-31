@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.sync2
+package io.github.aedev.flow.sync2
 
 import io.ktor.http.ContentType
 import io.ktor.http.HttpStatusCode

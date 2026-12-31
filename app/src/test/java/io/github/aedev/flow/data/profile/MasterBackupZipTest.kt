@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.data.profile
+package io.github.aedev.flow.data.profile
 
 import com.google.common.truth.Truth.assertThat
 import kotlinx.serialization.json.Json

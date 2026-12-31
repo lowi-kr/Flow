@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.di
+package io.github.aedev.flow.di
 
 import android.content.Context
 import dagger.Module
@@ -6,10 +6,10 @@ import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
-import com.arubr.smsvcodes.data.local.AppDatabase
-import com.arubr.smsvcodes.data.local.dao.NotificationDao
-import com.arubr.smsvcodes.data.local.dao.PlaylistDao
-import com.arubr.smsvcodes.data.local.dao.VideoDao
+import io.github.aedev.flow.data.local.AppDatabase
+import io.github.aedev.flow.data.local.dao.NotificationDao
+import io.github.aedev.flow.data.local.dao.PlaylistDao
+import io.github.aedev.flow.data.local.dao.VideoDao
 import javax.inject.Qualifier
 import javax.inject.Singleton
 
@@ -58,55 +58,55 @@ object DatabaseModule {
     @Provides
     fun provideNoteDao(
         @ProfileDb database: AppDatabase,
-    ): com.arubr.smsvcodes.data.local.dao.NoteDao = database.noteDao()
+    ): io.github.aedev.flow.data.local.dao.NoteDao = database.noteDao()
 
     @Provides
     fun provideCacheDao(
         @ProfileDb database: AppDatabase,
-    ): com.arubr.smsvcodes.data.local.dao.CacheDao = database.cacheDao()
+    ): io.github.aedev.flow.data.local.dao.CacheDao = database.cacheDao()
 
     @Provides
     fun provideHomeFeedCacheDao(
         @ProfileDb database: AppDatabase,
-    ): com.arubr.smsvcodes.data.local.dao.HomeFeedCacheDao = database.homeFeedCacheDao()
+    ): io.github.aedev.flow.data.local.dao.HomeFeedCacheDao = database.homeFeedCacheDao()
 
     @Provides
     fun provideDownloadDao(
         @DeviceDb database: AppDatabase,
-    ): com.arubr.smsvcodes.data.local.dao.DownloadDao = database.downloadDao()
+    ): io.github.aedev.flow.data.local.dao.DownloadDao = database.downloadDao()
 
     @Provides
     fun provideDownloadCollectionDao(
         @DeviceDb database: AppDatabase,
-    ): com.arubr.smsvcodes.data.local.dao.DownloadCollectionDao = database.downloadCollectionDao()
+    ): io.github.aedev.flow.data.local.dao.DownloadCollectionDao = database.downloadCollectionDao()
 
     @Provides
     fun provideRecognitionHistoryDao(
         @ProfileDb database: AppDatabase,
-    ): com.arubr.smsvcodes.data.local.dao.RecognitionHistoryDao = database.recognitionHistoryDao()
+    ): io.github.aedev.flow.data.local.dao.RecognitionHistoryDao = database.recognitionHistoryDao()
 
     @Provides
     fun provideSubscriptionGroupDao(
         @ProfileDb database: AppDatabase,
-    ): com.arubr.smsvcodes.data.local.dao.SubscriptionGroupDao = database.subscriptionGroupDao()
+    ): io.github.aedev.flow.data.local.dao.SubscriptionGroupDao = database.subscriptionGroupDao()
 
     @Provides
     fun provideWatchHistoryDao(
         @ProfileDb database: AppDatabase,
-    ): com.arubr.smsvcodes.data.local.dao.WatchHistoryDao = database.watchHistoryDao()
+    ): io.github.aedev.flow.data.local.dao.WatchHistoryDao = database.watchHistoryDao()
 
     @Provides
     fun provideSyncLogDao(
         @ProfileDb database: AppDatabase,
-    ): com.arubr.smsvcodes.data.local.dao.SyncLogDao = database.syncLogDao()
+    ): io.github.aedev.flow.data.local.dao.SyncLogDao = database.syncLogDao()
 
     @Provides
     fun provideSyncPeerDao(
         @ProfileDb database: AppDatabase,
-    ): com.arubr.smsvcodes.data.local.dao.SyncPeerDao = database.syncPeerDao()
+    ): io.github.aedev.flow.data.local.dao.SyncPeerDao = database.syncPeerDao()
 
     @Provides
     fun provideMusicGraphDao(
         @ProfileDb database: AppDatabase,
-    ): com.arubr.smsvcodes.data.local.dao.MusicGraphDao = database.musicGraphDao()
+    ): io.github.aedev.flow.data.local.dao.MusicGraphDao = database.musicGraphDao()
 }

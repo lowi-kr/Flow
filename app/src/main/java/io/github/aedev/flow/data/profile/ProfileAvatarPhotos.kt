@@ -1,4 +1,4 @@
-package com.arubr.smsvcodes.data.profile
+package io.github.aedev.flow.data.profile
 
 import android.content.Context
 import android.graphics.Bitmap

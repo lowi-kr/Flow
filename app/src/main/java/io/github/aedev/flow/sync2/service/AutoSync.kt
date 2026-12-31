@@ -1,8 +1,8 @@
-package com.arubr.smsvcodes.sync2.service
+package io.github.aedev.flow.sync2.service
 
 import android.content.Context
 import dagger.hilt.android.qualifiers.ApplicationContext
-import com.arubr.smsvcodes.data.local.PlayerPreferences
+import io.github.aedev.flow.data.local.PlayerPreferences
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import javax.inject.Inject

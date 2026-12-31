@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.player.audio
+package io.github.aedev.flow.player.audio
 
 import androidx.media3.common.Player
-import com.arubr.smsvcodes.player.MutePausePolicy
+import io.github.aedev.flow.player.MutePausePolicy
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.launch

@@ -1,7 +1,7 @@
-package com.arubr.smsvcodes.ui.screens.sync.linked
+package io.github.aedev.flow.ui.screens.sync.linked
 
-import com.arubr.smsvcodes.sync2.live.LivePeer
-import com.arubr.smsvcodes.sync2.service.LinkedDevice
+import io.github.aedev.flow.sync2.live.LivePeer
+import io.github.aedev.flow.sync2.service.LinkedDevice
 
 /** What the live channel says of a device that can be reached now: the title it plays, if it plays. */
 internal data class DevicePresence(

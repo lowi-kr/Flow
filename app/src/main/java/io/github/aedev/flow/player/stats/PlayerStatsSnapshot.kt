@@ -1,8 +1,8 @@
-package com.arubr.smsvcodes.player.stats
+package io.github.aedev.flow.player.stats
 
 import androidx.annotation.StringRes
 import androidx.compose.runtime.Immutable
-import com.arubr.smsvcodes.R
+import io.github.aedev.flow.R
 import java.math.BigDecimal
 import java.math.RoundingMode
 import java.util.Locale
